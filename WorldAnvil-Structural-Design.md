@@ -1,4 +1,4 @@
-## Project Proposal: WorldAnvil Template and Organizational Design for the Blended Shadow Puppet (BSP) Project
+## Project: WorldAnvil Structural Design for the Blended Shadow Puppet (BSP) Project
 
 ### Project Overview:
 This project focuses on the design and implementation of a structured, user-friendly **WorldAnvil** site for the **Blended Shadow Puppet (BSP)** project. The goal is to provide comprehensive templates and an intuitive organization that captures all aspects of the BSP world, including world-building, research, performance, and narrative development. The **primary focus** is on creating a clear structure with standardized templates for different content types and ensuring easy access to information.
