@@ -2,4 +2,5 @@ In order for the BSP universe to be consistent, a system of researching, designi
 
 Project Activities:
 GitHub-WorldAnvil Integration
-WorldAnvil design and organization structure.
+[WorldAnvil design and organization structure](.
+
