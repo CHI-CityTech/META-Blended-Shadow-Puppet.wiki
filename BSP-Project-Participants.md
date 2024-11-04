@@ -3,10 +3,11 @@
 ## Project activity, Fall 2024
 In Fall 2024, eight students participated in a research/design phase across multiple project activities.  
 
-- **Begum, Priya**  
-  **Project**: Project Management and Coordination [proposal](https://docs.google.com/document/d/1-zqDTzT1-qFCXH0JD6zMqpXDfrvb6A2uWM_DEsm3pNE/edit?usp=sharing) 
-  **Activity**: Internship  
-  *Description*: Managing project schedules, team coordination, and communication for ongoing BSP initiatives.
+- **Begum, Priya**  Internship
+  **Project**: Project Management and Coordination [proposal](https://docs.google.com/document/d/1-zqDTzT1-qFCXH0JD6zMqpXDfrvb6A2uWM_DEsm3pNE/edit?usp=sharing)   
+  Managing project schedules, team coordination, and communication for ongoing BSP initiatives.  
+  Experimenting with Image Generating AI to create digital assets for the web sites.
+
 
 - **Cheung, Sam**  
   **Project**: Creating a Twine Interactive Game Based on the BSP Core Story  
