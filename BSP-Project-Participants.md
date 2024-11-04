@@ -1,7 +1,10 @@
-# Project and Internship Proposals
+# BSP Project Activity
+
+## Project activity, Fall 2024
+In Fall 2024, eight students participated in a research/design phase across multiple project activities.  
 
 - **Begum, Priya**  
-  **Project**: Project Management and Coordination  
+  **Project**: Project Management and Coordination [proposal](https://docs.google.com/document/d/1-zqDTzT1-qFCXH0JD6zMqpXDfrvb6A2uWM_DEsm3pNE/edit?usp=sharing) 
   **Activity**: Internship  
   *Description*: Managing project schedules, team coordination, and communication for ongoing BSP initiatives.
 
@@ -39,6 +42,11 @@
   **Project**: Character Creation and Asset Development for Blended Shadow Puppet Game Environment in Unity  
   **Activity**: Internship  
   *Description*: Designing and developing characters and assets for the BSP game environment, utilizing Unity to bring shadow puppetry into a digital format.
+
+- **Smith, David B.**  
+  **Role**: Artistic Director, CHI  
+  **Activity**: Overall Management and Mentoring  
+  *Description*: Leading and overseeing all CHI projects, providing artistic direction, strategic management, and mentorship to students and interns. Guiding the integration of creative and cultural elements across projects, with a focus on fostering innovation and collaborative development within the Blended Shadow Puppet and Balanced Blended Space frameworks.
 
 - **Wu, ZiXuan**  
   **Project**: Developing a Pilot Framework for a Virtual Shadow Puppet Environment in Unity  
